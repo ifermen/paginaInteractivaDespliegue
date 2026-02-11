@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GymHub</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Overpass:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top border-bottom shadow-sm">
+    <div class="container">
+      <a href="#" class="text-black text-decoration-none">
+        <h1 class="m-0"><strong>GymHub</strong></h1>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+  
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link text-black" href="#" onclick="playNotification()">
+              <img src="assets/img/icon/home.svg" class="nav-icon">
+              <strong>Inicio</strong>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-black" href="#clases" onclick="playNotification()">
+              <img src="assets/img/icon/class.svg" class="nav-icon">
+              <strong>Clases</strong>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-black" href="#planes" onclick="playNotification()">
+              <img src="assets/img/icon/dumbell.svg" class="nav-icon">
+              <strong>Planes</strong>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero text-center">
+    <video autoplay muted loop playsinline>
+      <source src="assets/media/video.mp4" type="video/mp4">
+    </video>
+    <div class="hero-overlay"></div>
+  
+    <div class="container position-relative">
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <h1 class="fw-bold mb-3">Transforma tu cuerpo</h1>
+          <p class="lead mb-4">Entrena con los mejores profesionales</p>
+          <a href="#planes" class="btn btn-primary btn-lg px-4" onclick="playNotification()">Ver planes</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- ABOUT -->
+  <section class="section bg-light">
+    <div class="container text-center">
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <h2>Sobre nosotros</h2>
+          <p class="mt-3">Somos un gimnasio moderno con equipamiento de última generación y entrenadores certificados para ayudarte a alcanzar tus objetivos.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- CLASES -->
+  <section id="clases" class="section">
+    <div class="container">
+      <h2 class="text-center mb-5">Nuestras Clases</h2>
+      <div class="row g-4">
+        <div class="col-12 col-sm-6 col-lg-4">
+          <div class="card h-100">
+            <img src="assets/img/funtional.jpg" class="card-img-top" alt="Clase funcional">
+            <div class="card-body">
+              <h5 class="card-title">Entrenamiento Funcional</h5>
+              <p class="card-text">Mejora fuerza, resistencia y movilidad.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-4">
+          <div class="card h-100">
+            <img src="assets/img/cardio.jpg" class="card-img-top" alt="Clase cardio">
+            <div class="card-body">
+              <h5 class="card-title">Cardio</h5>
+              <p class="card-text">Quema grasa y mejora tu salud cardiovascular.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-4">
+          <div class="card h-100">
+            <img src="assets/img/strength.jpeg" class="card-img-top" alt="Clase fuerza">
+            <div class="card-body">
+              <h5 class="card-title">Fuerza</h5>
+              <p class="card-text">Desarrolla masa muscular y potencia.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLANES -->
+  <section id="planes" class="section bg-dark text-white">
+    <div class="container">
+      <h2 class="text-center mb-5">Planes</h2>
+      <div class="row g-4">
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card text-center h-100">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Básico</h5>
+              <p class="card-text">Acceso general al gimnasio.</p>
+              <h3 class="my-3">29€/mes</h3>
+              <button class="btn btn-primary mt-auto" onclick="playNotification()">Elegir</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card text-center h-100">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Pro</h5>
+              <p class="card-text">Incluye clases dirigidas.</p>
+              <h3 class="my-3">49€/mes</h3>
+              <button class="btn btn-primary mt-auto" onclick="playNotification()">Elegir</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card text-center h-100">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Elite</h5>
+              <p class="card-text">Entrenador personal + nutrición.</p>
+              <h3 class="my-3">79€/mes</h3>
+              <button class="btn btn-primary mt-auto" onclick="playNotification()">Elegir</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- FOOTER -->
+<footer class="bg-dark border-top text-white text-center p-4">
+  <p class="m-0">© 2026 GymHub. Creado por Iván Fernández Méndez.</p>
+</footer>
+
+<audio id="notificationSound" src="assets/media/notification.mp3"></audio>
+
+<script>
+  function playNotification() {
+    const audio = document.getElementById('notificationSound');
+    audio.currentTime = 0;
+    audio.play();
+  }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,94 @@
+body {
+  font-family: 'Overpass', sans-serif;
+  padding-top: 80px;
+}
+
+/* NAV */
+.nav-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+}
+
+.nav-icon {
+  width: 22px;
+  height: 22px;
+  flex: 0 0 22px;
+}
+
+/* HERO */
+.hero {
+  position: relative;
+  min-height: 85vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  color: white;
+  padding: 60px 0;
+}
+
+.hero video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -2;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: -1;
+}
+
+/* SECTIONS */
+.section {
+  padding: 70px 0;
+}
+
+.card img {
+  height: 220px;
+  object-fit: cover;
+}
+
+/* RESPONSIVE TYPOGRAPHY */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .hero p {
+    font-size: 1rem;
+  }
+
+  .navbar h1 {
+    font-size: 1.4rem;
+    margin: 0;
+  }
+
+  .section {
+    padding: 50px 0;
+  }
+
+  .card img {
+    height: 180px;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero {
+    min-height: 75vh;
+  }
+
+  .hero h1 {
+    font-size: 1.7rem;
+  }
+
+  .hero .btn {
+    width: 100%;
+  }
+}
